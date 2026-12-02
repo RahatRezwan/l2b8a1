@@ -7,8 +7,8 @@ This repository contains my solutions and blog posts for the B8A1 TypeScript and
 ```text
 l2b8a1/
 ├── solutions.ts
-├── blog-1.md
-├── blog-4.md
+├── type-vs-interface.md
+├── generic-and-promise.md
 └── README.md
 ```
 
@@ -20,8 +20,8 @@ The `solutions.ts` file contains solutions to all 8 coding problems, covering di
 
 I selected and completed the following two blog topics:
 
-1. [Type vs Interface in TypeScript](./blog-1.md)
-2. [Generics and Promise in TypeScript](./blog-4.md)
+1. [Type vs Interface in TypeScript](type-vs-interface.md)
+2. [Generics and Promise in TypeScript](generic-and-promise.md)
 
 ## 🛠️ Technologies Used
 
